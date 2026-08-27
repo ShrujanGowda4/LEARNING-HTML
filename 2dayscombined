@@ -1,0 +1,146 @@
+<!doctype html>
+<html>
+<head>
+<title> TECHNOVA SOLUTION INTERNSHIP REGISTRATION PORTAL </title>
+<meta name="Description" content="this page is used for registering internship for the student for the company technova solution"
+<meta name="keyword" content="internship registration placement">
+<meta name="language" content="en-us">
+</head>
+<body>
+<fieldset>
+<legend> INTERNSHIP REGISTRATION PORTAL </legend>
+<label for="name">NAME:</label>
+<input type="text"id="name" name=""></br><br><br>
+&nbspUSN:
+<input type="text" name=""><br><br><br>
+ADDRESS:<br>
+<textarea rows="10" cols="50"></textarea><br><br><br>
+GENDER:<br>
+YES:
+<input type="radio" name="yesorno" value=""><br>
+NO:
+<input type="radio" name="yesorno" value=""><br>
+OTHERS:
+<input type="radio" name="yesorno" value=""><br><br>
+SKILLS:<br>
+<input type="checkbox" name="" >PYTHON<br>
+<input type="checkbox" name="" >JAVA<br>
+<input type="checkbox" name="" >CSS<br>
+<input type="checkbox" name="" >HTML<br><br>
+DEPARTMENT:<br>
+<select>
+<option value="cs">CS</option value><br>
+<option value="cs">MECH</option value><br>
+<option value="cs">IS</option value><br>
+<option value="cs">CIVIL</option value><br>
+</select><br><br>
+YEAR OF STUDY:<br>
+<input type="date"><br><br><br>
+CPMPANY INFO:<br>
+<iframe frameborder="1" width="500" height="300" src="1.html" name="iframe" id=""></iframe><br><br>
+<a href="2.html" target="iframe">CLICK HERE</a><br><br>
+
+JOB OPPORTUNITIES:
+<ol> 
+<li><a href="#se">SE</a></li>
+<li><a href="#cybsec">CYB SEC</a></li>
+<li><a href="#dev ops">DEV OPS</a></li>
+<li><a href="#fs">FS</a></li>
+<li><a href="#tester">TESTER</a></li>
+</ol>
+
+<table>
+<pr>SE</pr>
+<a name="se"></a>
+<tr>
+<th>&nbsp&nbsp&nbsp&nbspROLE</th>
+<th>&nbsp&nbsp&nbsp&nbspDURATION</th>
+<th>&nbsp&nbsp&nbsp&nbspELIGIBILITY</th>
+<th>&nbsp&nbsp&nbsp&nbspLOCATION</th>
+<tr>
+<td>&nbsp&nbsp&nbsp&nbspSOFT DEV</td>
+<td>&nbsp&nbsp&nbsp&nbsp2MONTHS</td>
+<td>&nbsp&nbsp&nbsp&nbspBE</td>
+<td>&nbsp&nbsp&nbsp&nbspMYSORE</td>
+</tr>
+</table><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+
+
+<table>
+<pr>CYBPER SECURITY</pr>
+<a name="cybsec"></a>
+<tr>
+<th>&nbsp&nbsp&nbsp&nbspROLE</th>
+<th>&nbsp&nbsp&nbsp&nbspDURATION</th>
+<th>&nbsp&nbsp&nbsp&nbspELIGIBILITY</th>
+<th>&nbsp&nbsp&nbsp&nbspLOCATION</th>
+<tr>
+<td>&nbsp&nbsp&nbsp&nbspCYBER SECURITY</td>
+<td>&nbsp&nbsp&nbsp&nbsp5MONTHS</td>
+<td>&nbsp&nbsp&nbsp&nbspBE</td>
+<td>&nbsp&nbsp&nbsp&nbspBANGLORE</td>
+</tr>
+</table><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+
+
+
+
+<table>
+<pr>DEV OPS</pr>
+<a name="dev ops"></a>
+<tr>
+<th>&nbsp&nbsp&nbsp&nbspROLE</th>
+<th>&nbsp&nbsp&nbsp&nbspDURATION</th>
+<th>&nbsp&nbsp&nbsp&nbspELIGIBILITY</th>
+<th>&nbsp&nbsp&nbsp&nbspLOCATION</th>
+<tr>
+<td>&nbsp&nbsp&nbsp&nbspDEV OPS</td>
+<td>&nbsp&nbsp&nbsp&nbsp9MONTHS</td>
+<td>&nbsp&nbsp&nbsp&nbspBE</td>
+<td>&nbsp&nbsp&nbsp&nbspBANGLORE</td>
+</tr>
+</table><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+
+<table>
+<pr>FULL STACK</pr>
+<a name="fs"></a>
+<tr>
+<th>&nbsp&nbsp&nbsp&nbspROLE</th>
+<th>&nbsp&nbsp&nbsp&nbspDURATION</th>
+<th>&nbsp&nbsp&nbsp&nbspELIGIBILITY</th>
+<th>&nbsp&nbsp&nbsp&nbspLOCATION</th>
+<tr>
+<td>&nbsp&nbsp&nbsp&nbspFULL STACK</td>
+<td>&nbsp&nbsp&nbsp&nbsp18MONTHS</td>
+<td>&nbsp&nbsp&nbsp&nbspBE</td>
+<td>&nbsp&nbsp&nbsp&nbspCHENNAI</td>
+</tr>
+</table><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+
+<table>
+<pr>TESTER</pr>
+<a name="tester"></a>
+<tr>
+<th>&nbsp&nbsp&nbsp&nbspROLE</th>
+<th>&nbsp&nbsp&nbsp&nbspDURATION</th>
+<th>&nbsp&nbsp&nbsp&nbspELIGIBILITY</th>
+<th>&nbsp&nbsp&nbsp&nbspLOCATION</th>
+<tr>
+<td>&nbsp&nbsp&nbsp&nbspTESTER</td>
+<td>&nbsp&nbsp&nbsp&nbsp9MONTHS</td>
+<td>&nbsp&nbsp&nbsp&nbspBE</td>
+<td>&nbsp&nbsp&nbsp&nbspBANGLORE</td>
+</tr>
+</table><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+</fieldset>
+
+<p> COMPANY OFFICIAL WEB SITE</p>
+<a href="https://voters.eci.gov.in/">WEB SITE</a>
+
+
+</body>
+</html>
