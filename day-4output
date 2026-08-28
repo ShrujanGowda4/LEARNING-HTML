@@ -1,0 +1,59 @@
+<!doctype html>
+<html>
+<head>
+<link rel="stylesheet" type="text/css" href="C:\Users\hp\Desktop\html\day4practise.css">
+<title> movie.html</title>
+</head>
+<body>
+<h1> MY FAVOURITE MOVIES </h1>
+<ol>
+<li class="name green">Joker</li>
+<p class="purple">October 4, 2019 - Arthur wears two masks -- the one he paints for his day job as a clown, and the guise he projects in a futile attempt to feel like he's part of the world around him</p>
+<video width="630" height="360" controls loop source src="C:\Users\hp\Desktop\html\jocker clip.mp4"></video><br>
+<audio controls source src="C:\Users\hp\Music\Joker bgm.mp3"></audio>
+</ol>
+
+<ol>
+<li class="name red">Avengers</li>
+<p class="blue">The Avengers are a fictional team of superheroes appearing in Marvel Comics, created by writer Stan Lee and artist Jack Kirby with their debut in The Avengers #1 in September 1963.</p>
+<video width="630" height="360" controls source src="C:\Users\hp\Desktop\html\avengers-clip.mp4"></video><br>
+<audio controls source src="C:\Users\hp\Desktop\html\avengers theme song.mp3"></audio>
+</ol>
+
+
+
+</body>
+</html>
+
+## css code
+
+.blue{
+color:blue;
+font-weight:normal;
+text-decoration:underline;
+}
+
+.purple{
+color:purple;
+font-weight:bold;
+text-decoration:underline;
+}
+
+p{
+font-size:20px;
+font-family:calibri;
+}
+
+li.name{
+font-size:40px;
+border-bottom:1px solid black;
+}
+
+li.red{
+color:red;
+}
+
+li.green{
+color:green;
+}
+
