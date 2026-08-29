@@ -1,0 +1,123 @@
+<!doctype html>
+<html>
+<head>
+<title> Wildlife Encyolopedia </title>
+<link rel="stylesheet" type="text/css" href="C:\Users\hp\Desktop\html\day5-test.css">
+</head>
+<body>
+<h1 style="color:blue;text-align:center;text-decoration:underline"> Wildlife Encyclopedia </h1>
+<p class="intro">Wildlife refers to <i>undomesticated </i>animals and uncultivated plant species which can exist in their natural habitat, but has come to include all organisms that grow or live wild in an area without being introduced by humans. Wildlife was also synonymous to game, birds and mammals hunted for sport. Wildlife can be found in all ecosystems, both wild and most developed urban areas, forming distinct groups. While the term in popular culture usually refers to animals that are untouched by human existence, most scientists agree that much wildlife is affected by humans. Some wildlife threaten human safety, health, property and quality of life, but many wild animals have value to humans, whether economic, educational, or sentimental.</p>
+<ol> 
+<li class="subhead1 color1">Lion</li>
+<p class="style pcolor1">The lion (Panthera leo) is a large cat of the genus Panthera, currently ranging only in Sub-Saharan Africa and India. It has a muscular, broad-chested body; a short, rounded head; round ears; and a dark, hairy tuft at the tip of its tail. It is sexually dimorphic; adult male lions are larger than females and have a prominent mane that extends from the head to the shoulders and chest.</p>
+<img class="vid"src="C:\Users\hp\Desktop\html\lion.webp"><br><br><br>
+<li class="subhead1 color2">Eagle</li>
+<p class="style pcolor2">An eagle is a powerful bird of prey known for its keen vision, strength, and majestic flight, often symbolizing freedom, leadership, and resilience.  These raptors possess piercing eyesight that allows them to spot prey from great distances, and their powerful wings enable them to soar effortlessly, often riding storms to gain altitude rather than avoiding them. .</p>
+<img src="C:\Users\hp\Desktop\html\eagle photo.webp"><br><br><br>
+<video class="vid" width="630" height="320" controls>
+<source src="C:\Users\hp\Desktop\html\eagle video.mp4">
+</video>
+
+<li class="subhead1 color3">Dolphin</li>
+<p class="style pcolor3">A dolphin is any one of the 40 extant species of aquatic mammal from the cetacean families Delphinidae (the oceanic dolphins), Platanistidae (the Indian river dolphins), Iniidae (the New World river dolphins), Pontoporiidae (the brackish dolphins), and the probably extinct Lipotidae (baiji or Chinese river dolphin). All these families belong to the parvorder Odontoceti, i.e., toothed whales, which also include the closely related families Monodontidae (beluga and narwhal) and Phocoenidae (porpoises), as well as the more distant families Physeteroidea (sperm whales) and Ziphiidae (beaked whales).</p>
+<img class="vid" src="C:\Users\hp\Desktop\html\dolphin photo.webp"><br><br><br>
+<audio class="vid" controls source src="C:\Users\hp\Desktop\html\dolphin sound.mp3"></audio>
+</ol>
+
+<div class="facts">
+<h2>Intresting Facts:</h2>
+<ul class="font"><li>Lions:Lions are the only big cats that live in social groups called prides, which typically consist of 10 to 15 related females, their cubs, and a few males.  They are the second-largest big cats, surpassed only by tigers, and are apex predators found primarily in the African savannas and a small population in India's Gir Forest</li><br>
+<li>Eagle:Eagles are apex predators with eyesight four to eight times sharper than humans, allowing them to spot prey from over a mile away.  There are over 60 species of eagles worldwide, with the Bald Eagle being the most iconic symbol of the United States since 1782</li><br>
+<li>Dolphin:Dolphins are marine mammals, not fish, meaning they are warm-blooded, breathe air through a blowhole, give birth to live young, and nurse their calves.  They belong to the family Delphinidae, which includes over 40 species ranging from the small Hector’s dolphin to the massive orca (killer whale), the largest member of the family.</li><br>
+</ul>
+</div>
+
+
+</body>
+</html>
+
+
+
+
+##css <code>
+    p.intro{
+line-height:30px;
+color:green;
+margin-left:20px;
+margin-right:20px;
+font-size:20px
+}
+
+li.subhead1{
+font-size:40px;
+font-family:calibri;
+text-decoration:underline;
+margin-left:10px;
+
+}
+
+li.color1{
+color:orange;
+}
+
+li.color2{
+color:yellow;
+}
+
+li.color3{
+color:red;
+}
+
+
+p.style{
+font-size:20px;
+line-height:30px;
+}
+
+
+p.pcolor1{
+color:orange;
+}
+
+p.pcolor2{
+color:yellow;
+}
+
+p.pcolor3{
+color:red;
+}
+
+
+
+h2{
+color:#ffcf79;
+text-decoration:underline;
+margin-left:10px;
+
+}
+
+div.facts{
+padding:5px;
+border:black 2px solid;
+color:green;
+margin-left:5px;
+margin-right:5px;
+margin-top:50px;
+
+}
+
+.font{
+font-size:20px;
+}
+
+.vid{
+display:block;
+margin:auto
+}
+</code>
+
+
+
+
+
+
