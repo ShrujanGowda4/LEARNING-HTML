@@ -1,0 +1,175 @@
+<!doctype html>
+<html>
+<head>
+<link rel="stylesheet" type="text/css" href="C:\Users\hp\Desktop\html\day-6stylesheet.css">
+</head>
+
+<body>
+<div id="main">
+<h1>The Fish web site</h1>
+
+<p class="para1">Welcome to the Fish web site. Everything you want to know about fish is in this web site.</p><br>
+<img class="whale" src="C:\Users\hp\Desktop\html\tuna-fish.webp">
+
+
+<h2>This is a section on bass fish</h2>
+</div>
+<div id="para">
+<p class="paragraph">Bass fish live in lakes.Bass is a common name for numerous species of ray-finned fish within the order Perciformes (and some in Moroniformes), encompassing both freshwater and marine environments.  The term is not a formal taxonomic rank but rather a label used for many predatory, perch-like fishes, many of which are highly valued as game fish and food sources Bass species are generally classified into three main families: Serranidae (sea basses), Moronidae (temperate basses like striped and white bass), and Centrarchidae (sunfishes, including largemouth and smallmouth black bas</p>
+
+<p class="paragraph">Fish are <span class="highlight">aquatic, anamniotic, gill-bearing vertebrates</span> with a tough cranium but lacking limbs with digits, representing the most diverse group of vertebrates with over <span style="color:red">34,000</span> species.  They are primarily cold-blooded (ectothermic), though exceptions like the opah exist, and breathe by absorbing dissolved oxygen through gills while using fins for propulsion and balance. 
+
+Modern phylogenetics classifies fish as a<span style="text-decoration:underline"> paraphyletic </span>group including all vertebrates except tetrapods, divided into three main lineages sh (Chondrichthyes, such as sharks and rays), and jawless fish (Agnatha, such as lampreys) Fish are aquatic, gill-bearing vertebrates that lack limbs with digits, encompassing approximately 33,000 to 34,000 species, which constitutes more than half of all known vertebrate species.  They are primarily categorized into bony fish (Osteichthyes), cartilaginous fish (Chondrichthyes, such as sharks and rays), and jawless fish (Agnatha, such as lampreys). Fish are aquatic, gill-bearing vertebrates that lack limbs with digits, encompassing approximately 33,000 to 34,000 species, which constitutes more than half of all known vertebrate species.  They are primarily categorized into bony fish (Osteichthyes), cartilaginous fish (Chondrichthyes, such as sharks and rays), and jawless fish (Agnatha, such as lampreys).  </p>
+
+
+
+<p class="para4">Fish are aquatic, anamniotic, gill-bearing vertebrates with a tough cranium but lacking limbs with digits, representing the most diverse group of vertebrates with over 34,000 species.  They are primarily cold-blooded (ectothermic), though exceptions like the opah exist, and breathe by absorbing dissolved oxygen through gills while using fins for propulsion and balance. 
+
+
+Modern phylogenetics classifies fish as a paraphyletic group including all vertebrates except tetrapods, divided into three main lineages:</p>
+<p id="digi">Digital Signature are anamniotic, gill-bearing vertebrates with a tough cranium but lacking limbs with digits, representing the most diverse group of vertebrates with over 34,000 species.  They are primarily cold-blooded (ectothermic), though exceptions like the opah exist, and breathe by absorbing dissolved oxygen through gills while using fins for propulsion and balance. 
+</p>
+
+<div class="link">
+<h3> More about Fish</h3>
+<a href="C:\Users\hp\Desktop\html\p.html">Click here</a>
+</div>
+</div>
+
+</body>
+</html>
+
+
+
+##css code 
+body {
+
+font-family: Verdana, Arial, Geneva, Arial Black;
+font-weight: normal;
+background-color:#ffcf79;
+font-size:20px
+
+}
+
+h1,h2 {
+text-decoration:underline;
+font-size:200%;
+text-align:center;
+
+
+   
+}
+
+
+
+p.para1 {
+    color: blue;
+    font-size: 25px;
+    text-align:center;
+    
+}
+
+
+p.paragraph {
+    color: purple;
+    font-size: 25px;
+    font-style: italic;
+    line-height:50px;
+    background-color:yellow;
+    padding:20px;
+    border-color: black;
+    border-width: 5px;
+    border-style: solid;
+    margin:5px;
+    background-image:url("clear sky image.webp");
+    height:200px;
+    overflow:scroll;
+}
+
+p.para4 {
+    color: purple;
+    font-size: 25px;
+    font-style: italic;
+    line-height:50px;
+    background-color:orange;
+    margin-top:50px;
+    padding:8px;
+    border-color:black;
+    border-width:3px;
+    border-style:solid;
+    margin-right:600px;
+    border-radius:10px;
+
+    
+}
+
+.whale{
+display:block;
+border-color:black;
+border-style:dotted;
+border-width:2px;
+padding:5px;
+margin:auto;
+}
+
+#digi{
+padding:20px;
+border:thick black ridge;
+margin-right:800px;
+line-height:20px;
+border-top-style:dotted;
+border-top-color:red;
+color:green;
+
+
+}
+
+span.highlight{
+color:blue;
+}
+
+#main{
+color:red;
+}
+
+#para{
+}
+
+.link{
+color:red;
+border:green 5px ridge;
+padding-top:2px;
+padding-left:8px;
+margin-left:1100px;
+position:fixed;
+bottom:10px;
+right:50px;
+}
+
+
+a:link{
+color:blue;
+}
+
+a:visited{
+color:#8c8c9d;
+}
+
+a:hover{
+color:#F15A51;
+}
+
+
+
+##external page html
+<!doctype html>
+<html>
+<head>
+<title> Meglodon </title>
+<link rel="stylesheet" type="text/css" href="C:\Users\hp\Desktop\html\day-6stylesheet.css">
+</head>
+<body>
+<h1> meglodon</h1>
+<p class="paragraph"> This is a Biggest mammal ever lived on planet earth and some says its been extinct and some says its still out there under the oceans </p>
+</body>
+</html>
