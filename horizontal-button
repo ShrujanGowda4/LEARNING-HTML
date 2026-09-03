@@ -1,0 +1,56 @@
+
+<!doctype html>
+<html>
+<head>
+<link rel="stylesheet" type:"text/css" href="C:\Users\hp\Desktop\html\day-8practise.css">
+</head>
+<body>
+
+<ul>
+<li><a class="button" href="">Home</a></li>
+<li><a class="button" href="">Links</a></li>
+<li><a class="button" href="">Forum</a></li>
+<li><a class="button" href="">About</a></li>
+</ul>
+
+</body>
+</html>
+
+
+
+
+##css <code>
+    ul {
+    padding: 0;
+    style-line: none;
+}
+
+li {
+    display: inline;
+}
+
+a {
+    text-decoration: none;
+    font-size: 20px; 
+    float: left;
+    color:#666;
+    
+}
+
+.button {
+    background-color: #e7e7e7;
+    padding: 0 20px;
+    border: 1px solid black;
+    border-radius: 3px;
+    text-align: center;
+    box-sizing: border-box;
+    height: 30px;
+    line-height: 28px;
+margin-right:10px;
+}
+
+a:hover {
+    color: #000;
+    background-color: #dadada;
+}  
+</code>
