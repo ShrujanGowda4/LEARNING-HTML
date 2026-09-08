@@ -1,0 +1,96 @@
+<!doctype html>
+<html>
+<head>
+<link rel="stylesheet" type=text/css href="C:\Users\hp\Desktop\html\css-headernavi.css">
+</head>
+<body>
+<div id="header">
+</div>
+
+<div id="navigation">
+</div>
+
+<div class="float">
+<p> AUTHORIZED BY:SHRUJAN <BR>
+    DATED:12/2/3030<BR>
+    PLACE:MAGANDA</P>
+
+
+</div>
+
+<div class="main">
+<h1> India</h1>
+<p>India, officially the Republic of India,[j][20] is a country in South Asia. It is the world's seventh-largest country by area and the largest by population.[21] Bounded by the Indian Ocean on the south, the Arabian Sea on the southwest, and the Bay of Bengal on the southeast, it shares land borders with Pakistan to the west;[k] China, Nepal, and Bhutan to the north; and Bangladesh and Myanmar to the east. In the Indian Ocean, India is near Sri Lanka and the Maldives.[l]
+</p><br>
+<h1> After India</h1>
+<p>
+Early in the 2nd millennium, Muslim armies from Central Asia intermittently overran India's northern plains,[42] eventually establishing the Delhi Sultanate, and drawing India into the cosmopolitan networks of medieval Islam.[43] The Vijayanagara Empire created a long-lasting composite South Indian culture.[44] Sikhism, emerged in the Punjab, rejecting established religious institutions.[45][46] </P> <p>The Mughal Empire ushered in two centuries of economic expansion and relative peace,[47] leaving a rich architectural legacy.[48][49] Gradually expanding rule of the British East India Company turned India into a colonial economy,[50] consolidating its territorial sovereignty by the mid-19th century.[51] British Crown rule began in 1858. Although equality before the law promised to Indians was slow to materialise,[52][53] technological changes were intoduced[54] while modern education and the public life took root.>/p> 
+</div>
+
+
+</body>
+</html>
+
+
+
+
+#####css code
+body{
+background-color:#9c9f84;
+font-family:verdana;
+font-size:14px;
+margin:0px;
+}
+
+#header{
+margin:10px;
+height:90px;
+background-color:#5c755e;
+border-radius:5px;
+}
+
+
+#navigation{
+margin:10px;
+height:40px;
+background-color:#5c755e;
+border-radius:3px;
+
+}
+
+.main{
+background-color:#e5e4d7;
+padding:15px;
+margin-left:10px;
+margin-right:340px;
+margin-top:10px;
+margin-bottom:10px;
+border-radius:3px;
+font-size:120%;
+}
+
+p::first-letter{
+color:blue;
+font-size:120%;
+}
+
+
+h1{
+color:red;
+padding-top:0px;
+font-size:120%;
+}
+
+.float{
+background-color:#e5e4d7;
+margin-left:10px;
+margin-right:10px;
+margin-top:0px;
+margin-bottom:10px;
+padding:10px;
+font-size:150%;
+float:right;
+width:300px;
+}
+
+
